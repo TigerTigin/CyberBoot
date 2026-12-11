@@ -1,6 +1,6 @@
 # CyberBoot 🚀
 
-A small Python project that displays an ASCII-style title, runs a simple animated loading bar, and displays a completion message when finished.
+A small Python project that displays a cyber-themed ASCII title, runs an animated loading bar with a percentage counter, and displays a system initialization message when finished.
 
 ## 📌 About
 
@@ -9,8 +9,9 @@ CyberBoot is a simple Python script that uses the `pyfiglet` library to generate
 The program:
 - Displays **CyberBoot** using the `slant` font.
 - Runs an animated loading bar in the terminal.
-- Updates the loading bar every second.
-- Displays **Complete** when the loading process finishes.
+- Updates the loading bar with a percentage counter.
+- Displays a system initialization message when the loading process finishes.
+- Works on both Windows and Linux.
 
 ## 🛠️ Requirements
 
@@ -45,25 +46,29 @@ Run the Python script using:
 python main.py
 ```
 
-The program will display the CyberBoot banner, followed by a loading animation and a completion message.
+The program will display the CyberBoot banner, followed by an animated loading bar with a percentage counter and a final system initialization message.
 
 ## 📷 Example Output
 
 ```text
-   _____      _               ____              _   
-  / ____|    | |             |  _ \            | |  
- | |    _   _| |__   ___ _ __| |_) | ___   ___ | |_ 
- | |   | | | | '_ \ / _ \ '__|  _ < / _ \ / _ \| __|
- | |___| |_| | |_) |  __/ |  | |_) | (_) | (_) | |_ 
-  \_____\__, |_.__/ \___|_|  |____/ \___/ \___/ \__|
-         __/ |                                      
-        |___/                                       
-Loading: [----------]
-Loading: [=---------]
-Loading: [==--------]
-Loading: [===-------]
-...
-Complete
+   ______      __               ____              __
+  / ____/_  __/ /_  ___  _____ / __ )____  ____  / /_
+ / /   / / / / __ \/ _ \/ ___// __  / __ \/ __ \/ __/
+/ /___/ /_/ / /_/ /  __/ /   / /_/ / /_/ / /_/ / /_
+\____/\__, /_.___/\___/_/   /_____/\____/\____/\__/
+     /____/
+
+Initializing system...
+
+Loading: [==========] 100%
+
+   ______                          __
+  / ____/___  ____ ___  ____  ____/ /
+ / /   / __ \/ __ `__ \/ __ \/ __  /
+/ /___/ /_/ / / / / / / /_/ / /_/ /
+\____/\____/_/ /_/ /_/\____/\__,_/
+
+[+] SYSTEM INITIALIZED SUCCESSFULLY
 ```
 
 *Note: The actual ASCII output may vary depending on the terminal and font.*
@@ -71,11 +76,17 @@ Complete
 ## 📚 Libraries Used
 
 - **time** – Used to add delays between loading bar updates.
+- **sys** – Used to update terminal output and display the loading animation.
 - **pyfiglet** – Used to generate large ASCII-style text.
 
 ## 🎯 Purpose
 
-This is a small beginner-friendly Python project designed to experiment with terminal output, ASCII art, loops, and basic loading animations.
+This is a small beginner-friendly Python project designed to experiment with terminal output, ASCII art, loops, and basic loading animations while creating a cyber-themed system boot sequence.
+
+## 🖥️ Compatibility
+
+- Windows
+- Linux
 
 ## 📄 License
 
